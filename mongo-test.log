@@ -1,0 +1,5 @@
+MongoDB connected at mongodb://127.0.0.1:27017/sharemithra
+Synced 21 items into MongoDB
+Checked 2 legacy users for migration
+Checked 1 legacy bookings for migration
+Server: http://localhost:5002

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Enter Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" style="margin-top:50px;">
+  <h2>Enter Your Details</h2>
+
+  <form id="detailsForm">
+    
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" id="name" readonly>
+    </div>
+
+    <div class="form-group">
+      <label>Phone</label>
+      <input type="text" id="phone" required>
+    </div>
+
+    <div class="form-group">
+      <label>Address</label>
+      <textarea id="address" required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary" style="width:100%;">Continue to Payment</button>
+  </form>
+
+  <div id="bookingSummary" style="margin-top: 2rem;"></div>
+</div>
+
+<script src="details.js"></script>
+</body>
+</html>

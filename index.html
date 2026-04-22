@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShareMithra - Rent Accessories Worldwide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="logo">ShareMithra</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="auth-btns">
+        <a href="#" class="btn btn-secondary" onclick="openModal(); showLoginForm()">Login</a>
+        <a href="#" class="btn btn-primary" onclick="openModal(); showSignupForm()">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Rent Accessories Worldwide</h1>
+      <p>Discover & rent cameras, bikes, drones and more from people near you...</p>
+      <div class="search-bar">
+        <input type="text" class="search-input" id="searchInput" placeholder="Search accessories...">
+        <select class="search-select" id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="Camera">Camera</option>
+          <option value="Bike">Bike</option>
+          <option value="Drone">Drone</option>
+          <option value="Tools">Tools</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Outdoor">Outdoor</option>
+          <option value="Scooter">Scooter</option>
+        </select>
+        <button class="btn btn-primary" onclick="searchItems()">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="listings" id="listingsSection">
+    <div class="container">
+      <h2>Featured Rentals</h2>
+      <div class="grid" id="listingsGrid">
+        <!-- Listings populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Modal -->
+  <div id="authModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="modalBody">
+        <!-- Dynamic login/register form -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet for maps (loaded globally) -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "title": "Canon EOS R5",
+    "description": "Professional mirrorless camera with 45MP sensor.",
+    "price": 1999,
+    "category": "Camera",
+    "location": {
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "address": "Koramangala, Bangalore"
+    },
+    "images": ["images/CANON EOS R5.jpg"],
+    "owner": "user1"
+  },
+  {
+    "id": 2,
+    "title": "Trek Marlin MTB",
+    "description": "High-quality mountain bike for trails and city rides.",
+    "price": 489,
+    "category": "Bike",
+    "location": {
+      "lat": 12.9352,
+      "lng": 77.6245,
+      "address": "Indiranagar, Bangalore"
+    },
+    "images": ["images/MTB Bke.jpg"],
+    "owner": "user2"
+  },
+  {
+    "id": 3,
+    "title": "DJI Mini 4 Pro",
+    "description": "Compact drone for aerial footage with 4K video.",
+    "price": 4499,
+    "category": "Drone",
+    "location": {
+      "lat": 12.9279,
+      "lng": 77.6276,
+      "address": "Jayanagar 4th Block, Bangalore"
+    },
+    "images": ["images/DJI.jpg"],
+    "owner": "user3"
+  },
+  {
+    "id": 4,
+    "title": "Bosch Power Tools",
+    "description": "Cordless drill, saw set for DIY projects.",
+    "price": 1000,
+    "category": "Tools",
+    "location": {
+      "lat": 12.9215,
+      "lng": 77.451,
+      "address": "Jayanagar, Bangalore"
+    },
+    "images": ["images/BOSCH.jpg"],
+    "owner": "user1"
+  },
+  {
+    "id": 5,
+    "title": "Epson 4K Projector",
+    "description": "Portable 4K projector for movies and presentations.",
+    "price": 2000,
+    "category": "Electronics",
+    "location": {
+      "lat": 12.9345,
+      "lng": 77.6108,
+      "address": "MG Road, Bangalore"
+    },
+    "images": ["images/Epson.jpg"],
+    "owner": "user4"
+  },
+  {
+    "id": 6,
+    "title": "Coleman Camping Tent",
+    "description": "4-person waterproof tent for outdoor adventures.",
+    "price": 1200,
+    "category": "Outdoor",
+    "location": {
+      "lat": 12.8996,
+      "lng": 77.58,
+      "address": "HSR Layout, Bangalore"
+    },
+    "images": ["images/Coleman.jpg"],
+    "owner": "user2"
+  },
+  {
+    "id": 7,
+    "title": "PS5 Console",
+    "description": "Next-gen gaming console with ultra-high performance.",
+    "price": 1800,
+    "category": "Gaming",
+    "location": {
+      "lat": 12.9284,
+      "lng": 77.5379,
+      "address": "JP Nagar, Bangalore"
+    },
+    "images": ["images/PS5.jpg"],
+    "owner": "user5"
+  },
+  {
+    "id": 8,
+    "title": "Meta Quest 3 VR Headset",
+    "description": "Next-gen VR headset for immersive gaming.",
+    "price": 2200,
+    "category": "VR",
+    "location": {
+      "lat": 13.0262,
+      "lng": 77.6087,
+      "address": "Yelahanka, Bangalore"
+    },
+    "images": ["images/META.jpg"],
+    "owner": "user3"
+  },
+  {
+    "id": 9,
+    "title": "Ather EV",
+    "description": "Ather 450 X electric scooter with fast charging.",
+    "price": 800,
+    "category": "Scooter",
+    "location": {
+      "lat": 12.9219,
+      "lng": 77.6437,
+      "address": "Marathahalli, Bangalore"
+    },
+    "images": ["images/Ather.jpg"],
+    "owner": "user6"
+  },
+  {
+    "id": 10,
+    "title": "JBL PartyBox Speaker",
+    "description": "Portable Bluetooth sound system for parties.",
+    "price": 800,
+    "category": "Audio",
+    "location": {
+      "lat": 12.9155,
+      "lng": 77.5909,
+      "address": "Banaswadi, Bangalore"
+    },
+    "images": ["images/JBL PARTY.jpg"],
+    "owner": "user4"
+  },
+  {
+    "id": 11,
+    "title": "ASUS ROG Gaming Laptop",
+    "description": "RTX 4060 gaming laptop with high refresh rate.",
+    "price": 3500,
+    "category": "Laptop",
+    "location": {
+      "lat": 12.9248,
+      "lng": 77.5006,
+      "address": "Jayanagar 4th Block, Bangalore"
+    },
+    "images": ["images/ASUS.jpg"],
+    "owner": "user1"
+  },
+  {
+    "id": 12,
+    "title": "DSLR Lens Kit",
+    "description": "Professional DSLR lens kit for photography.",
+    "price": 1600,
+    "category": "Camera",
+    "location": {
+      "lat": 12.9306,
+      "lng": 77.5173,
+      "address": "Basavangudi, Bangalore"
+    },
+    "images": ["images/lens kit.jpg"],
+    "owner": "user7"
+  },
+  {
+    "id": 13,
+    "title": "Manfrotto Tripod",
+    "description": "Carbon fiber tripod with ball head for cameras.",
+    "price": 900,
+    "category": "Accessories",
+    "location": {
+      "lat": 12.9755,
+      "lng": 77.5953,
+      "address": "Kammanahalli, Bangalore"
+    },
+    "images": ["images/Tripod.jpg"],
+    "owner": "user2"
+  },
+  {
+    "id": 14,
+    "title": "Weber BBQ Grill",
+    "description": "Portable gas grill for camping and backyard.",
+    "price": 1300,
+    "category": "Outdoor",
+    "location": {
+      "lat": 12.9775,
+      "lng": 77.5563,
+      "address": "Hebbal, Bangalore"
+    },
+    "images": ["images/BBQ.jpg"],
+    "owner": "user8"
+  },
+  {
+    "id": 15,
+    "title": "Shure SM7B Microphone",
+    "description": "Professional wireless mic for podcasts/streaming.",
+    "price": 1100,
+    "category": "Audio",
+    "location": {
+      "lat": 12.9396,
+      "lng": 77.497,
+      "address": "Banashankari, Bangalore"
+    },
+    "images": ["images/Microphone.jpg"],
+    "owner": "user3"
+  },
+  {
+    "id": 16,
+    "title": "DJI Osmo Pocket 3",
+    "description": "Compact action camera with advanced stabilization.",
+    "price": 2400,
+    "category": "Camera",
+    "location": {
+      "lat": 13.0134,
+      "lng": 77.5651,
+      "address": "Frazer Town, Bangalore"
+    },
+    "images": ["images/DJI OSMO.jpg"],
+    "owner": "user9"
+  },
+  {
+    "id": 17,
+    "title": "Bowflex Kettlebell",
+    "description": "Adjustable kettlebells 8-40kg for home gym.",
+    "price": 700,
+    "category": "Fitness",
+    "location": {
+      "lat": 12.9484,
+      "lng": 77.5701,
+      "address": "Domlur, Bangalore"
+    },
+    "images": ["images/BowFlex.jpg"],
+    "owner": "user5"
+  },
+  {
+    "id": 18,
+    "title": "GoPro Hero 12 Black",
+    "description": "Action camera with HyperSmooth 6.0 stabilization.",
+    "price": 2800,
+    "category": "Camera",
+    "location": {
+      "lat": 12.9087,
+      "lng": 77.6519,
+      "address": "Bellandur, Bangalore"
+    },
+    "images": ["images/GoPro 12.jpg"],
+    "owner": "user10"
+  },
+  {
+    "id": 19,
+    "title": "TVS IQUBE EV",
+    "description": "TVS iQube electric scooter with smart connectivity features.",
+    "price": 699,
+    "category": "Scooter",
+    "location": {
+      "lat": 12.9855,
+      "lng": 77.5858,
+      "address": "RT Nagar, Bangalore"
+    },
+    "images": ["images/TVS.jpg"],
+    "owner": "user6"
+  },
+  {
+    "id": 20,
+    "title": "Rynox Riding Jacket",
+    "description": "High-performance riding jacket for motorcycle enthusiasts.",
+    "price": 500,
+    "category": "Clothing",
+    "location": {
+      "lat": 12.9445,
+      "lng": 77.5512,
+      "address": "Sanjayanagar, Bangalore"
+    },
+    "images": ["images/Rynox.jpg"],
+    "owner": "user4"
+  },
+  {
+    "id": 21,
+    "title": "TVS APACHE RTX 300",
+    "description": "High-performance motorcycle for riding enthusiasts.",
+    "price": 2100,
+    "category": "Bike",
+    "location": {
+      "lat": 12.9445,
+      "lng": 77.5512,
+      "address": "Srinagara, Bangalore"
+    },
+    "images": ["images/RTX 300.jpg"],
+    "owner": "user4"
+  }
+]
